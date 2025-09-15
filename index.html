@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="calculator">
+        <div class="output-container">
+          <button class="clear" onclick="clear()">clear</button>
+          <input type="text" placeholder="inter number" />
+        </div>
+        <div class="number-container">
+          <div class="left-site">
+            <div class="btn-line">
+              <button value="/" class="oprator oprator_/">/</button>
+              <button value="**" class="oprator oprator_**">**</button>
+              <button value="%" class="oprator oprator_%">%</button>
+            </div>
+            <div class="btn-line">
+              <button value="9" class="numbers">9</button>
+              <button value="8" class="numbers">8</button>
+              <button value="7" class="numbers">7</button>
+            </div>
+            <div class="btn-line">
+              <button value="6" class="numbers">6</button>
+              <button value="5" class="numbers">5</button>
+              <button value="4" class="numbers">4</button>
+            </div>
+            <div class="btn-line">
+              <button value="3" class="numbers">3</button>
+              <button value="2" class="numbers">2</button>
+              <button value="1" class="numbers">1</button>
+            </div>
+            <div class="btn-line">
+              <button value="." class="oprator oprator_.">.</button>
+              <button value="0" class="number">0</button>
+              <button value="=" class="oprator oprator_=">=</button>
+            </div>
+          </div>
+          <div class="right-site">
+            <button value="+" class="oprator oprator_+">+</button>
+            <button value="-" class="oprator oprator_-">-</button>
+            <button value="*" class="oprator oprator_*">*</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
